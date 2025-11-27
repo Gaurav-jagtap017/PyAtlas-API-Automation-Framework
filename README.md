@@ -132,7 +132,7 @@ Logging	Python logging module
 
 📥 Clone the repository
 
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/Gaurav-jagtap017/PyAtlas-API-Automation-Framework.git
 cd <repo-name>
 
 📦 Create Virtual Environment
