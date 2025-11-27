@@ -1,0 +1,9 @@
+# Ignore configuration files that might contain secrets
+config.py
+.env
+secrets.json
+*.log
+
+# Ignore Python virtual environments
+venv/
+.venv/
