@@ -84,13 +84,11 @@ Test Dashboard + Email Reports	🔜 Future Release
 📁 Project Structure
 
 API-Automation/
-│── assets/
-│   └── style.css
-│
 │── logs/
 │   └── pytest.log
 │
 │── reports/
+│   ├── assets
 │   ├── ParallelExecution.html
 │   ├── ParallelExecution2.html
 │   └── regression.html
